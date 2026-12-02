@@ -1,0 +1,75 @@
+{
+  "settings": {
+    "instagram": "sude.artsy",
+    "email": "",
+    "studio_image": "/assets/sunflowers-studio.webp",
+    "hero1_en": "A world",
+    "hero2_en": "through color.",
+    "heroDesc_en": "An encounter with vivid colors, familiar objects and imagined landscapes. Explore a selection of paintings by Sude Koska.",
+    "aboutDesc_en": "A portfolio of paintings exploring color, objects and landscapes. The selection brings together different visual subjects, from sunlit coastal scenes to playful reflections and flowers.",
+    "aboutNote_en": "Color, texture and the details in between.",
+    "studioDesc_en": "A different perspective on the paintings: canvas, texture, easels and the spaces in which the works were photographed.",
+    "contactDesc_en": "For portfolio enquiries and collaborations, get in touch on Instagram.",
+    "hero1_tr": "Renklerle",
+    "hero2_tr": "bir dünya.",
+    "heroDesc_tr": "Canlı renkler, tanıdık nesneler ve hayal edilen manzaralarla bir karşılaşma. Sude Koska’nın seçili resimlerini keşfedin.",
+    "aboutDesc_tr": "Renk, nesne ve manzaraları bir araya getiren bir resim portföyü. Seçki, güneşli kıyılardan neşeli yansımalara ve çiçeklere uzanan farklı görsel konuları buluşturuyor.",
+    "aboutNote_tr": "Renk, doku ve aralarındaki detaylar.",
+    "studioDesc_tr": "Resimlere farklı bir bakış: tuval, doku, şövaleler ve eserlerin fotoğraflandığı mekânlar.",
+    "contactDesc_tr": "Portföy ve iş birliği talepleri için Instagram üzerinden iletişime geçebilirsiniz."
+  },
+  "works": [
+    {
+      "group": "places",
+      "en": "Mediterranean landscape",
+      "tr": "Akdeniz manzarası",
+      "de": "A bright coastal landscape framed by lemon branches, with blue water and sunlit architecture.",
+      "dt": "Limon dallarıyla çevrelenen, mavi denizi ve güneşli mimarisiyle canlı bir kıyı manzarası.",
+      "image": "/assets/mediterranean.webp",
+      "studio_image": "/assets/mediterranean-studio.webp",
+      "year": "",
+      "medium_en": "",
+      "medium_tr": "",
+      "dimensions": ""
+    },
+    {
+      "group": "objects",
+      "en": "Disco balls",
+      "tr": "Disko topları",
+      "de": "Mirrored spheres and pink glasses bring together reflections, geometric patterns and bold color.",
+      "dt": "Aynalı küreler ve pembe kadehler, yansımaları, geometrik desenleri ve güçlü renkleri bir araya getiriyor.",
+      "image": "/assets/disco.webp",
+      "studio_image": "/assets/disco-studio.webp",
+      "year": "",
+      "medium_en": "",
+      "medium_tr": "",
+      "dimensions": ""
+    },
+    {
+      "group": "places",
+      "en": "Japanese landscape",
+      "tr": "Japonya manzarası",
+      "de": "A pagoda, blossoms and a mountain silhouette set against a red sky.",
+      "dt": "Kırmızı bir gökyüzünün önünde pagoda, çiçekler ve dağ silüeti.",
+      "image": "/assets/japan.webp",
+      "studio_image": "/assets/japan-studio.webp",
+      "year": "",
+      "medium_en": "",
+      "medium_tr": "",
+      "dimensions": ""
+    },
+    {
+      "group": "objects",
+      "en": "Sunflowers",
+      "tr": "Ayçiçekleri",
+      "de": "Yellow flowers on a circular blue ground, with visibly raised paint texture.",
+      "dt": "Mavi, yuvarlak bir zemin üzerinde belirgin kabartılı boya dokusuna sahip sarı çiçekler.",
+      "image": "/assets/sunflowers.webp",
+      "studio_image": "/assets/sunflowers-studio.webp",
+      "year": "",
+      "medium_en": "",
+      "medium_tr": "",
+      "dimensions": ""
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+backend:
+  name: github
+  repo: REPOSITORY_PLACEHOLDER
+  branch: main
+locale: tr
+site_url: https://stirring-macaron-0e9965.netlify.app
+display_url: https://stirring-macaron-0e9965.netlify.app
+media_folder: site/assets
+public_folder: /assets
+collections:
+- name: portfolio
+  label: Portföy yönetimi
+  editor:
+    preview: false
+  files:
+  - name: portfolio
+    label: Site ve eserler
+    file: content.json
+    format: json
+    fields:
+    - label: Site metinleri ve iletişim
+      name: settings
+      widget: object
+      fields:
+      - label: Ana sayfa başlığı · 1. satır (TR)
+        name: hero1_tr
+        widget: string
+        required: false
+      - label: Ana sayfa başlığı · 1. satır (EN)
+        name: hero1_en
+        widget: string
+        required: false
+      - label: Ana sayfa başlığı · 2. satır (TR)
+        name: hero2_tr
+        widget: string
+        required: false
+      - label: Ana sayfa başlığı · 2. satır (EN)
+        name: hero2_en
+        widget: string
+        required: false
+      - label: Ana sayfa açıklaması (TR)
+        name: heroDesc_tr
+        widget: text
+        required: false
+      - label: Ana sayfa açıklaması (EN)
+        name: heroDesc_en
+        widget: text
+        required: false
+      - label: Sanatçı biyografisi (TR)
+        name: aboutDesc_tr
+        widget: text
+        required: false
+      - label: Sanatçı biyografisi (EN)
+        name: aboutDesc_en
+        widget: text
+        required: false
+      - label: Sanatçı sözü (TR)
+        name: aboutNote_tr
+        widget: text
+        required: false
+      - label: Sanatçı sözü (EN)
+        name: aboutNote_en
+        widget: text
+        required: false
+      - label: Atölye açıklaması (TR)
+        name: studioDesc_tr
+        widget: text
+        required: false
+      - label: Atölye açıklaması (EN)
+        name: studioDesc_en
+        widget: text
+        required: false
+      - label: İletişim açıklaması (TR)
+        name: contactDesc_tr
+        widget: text
+        required: false
+      - label: İletişim açıklaması (EN)
+        name: contactDesc_en
+        widget: text
+        required: false
+      - label: Instagram kullanıcı adı
+        name: instagram
+        widget: string
+        required: false
+      - label: E-posta (herkese açık)
+        name: email
+        widget: string
+        required: false
+      - label: Atölye kapak fotoğrafı
+        name: studio_image
+        widget: image
+        required: false
+    - label: Eserler (sıralama = galeri sırası; ilk eser = kapak)
+      name: works
+      widget: list
+      summary: '{{fields.tr}}'
+      min: 1
+      fields:
+      - label: Eser adı (TR)
+        name: tr
+        widget: string
+      - label: Eser adı (EN)
+        name: en
+        widget: string
+      - label: Eser fotoğrafı
+        name: image
+        widget: image
+      - label: Koleksiyon
+        name: group
+        widget: select
+        options:
+        - label: Mekânlar ve manzaralar
+          value: places
+        - label: Nesneler ve doğa
+          value: objects
+      - label: Yapım yılı
+        name: year
+        widget: string
+        required: false
+      - label: Teknik (TR)
+        name: medium_tr
+        widget: string
+        required: false
+      - label: Teknik (EN)
+        name: medium_en
+        widget: string
+        required: false
+      - label: Boyut (ör. 50 × 70 cm)
+        name: dimensions
+        widget: string
+        required: false
+      - label: Eser açıklaması (TR)
+        name: dt
+        widget: text
+        required: false
+      - label: Eser açıklaması (EN)
+        name: de
+        widget: text
+        required: false
+      - label: Atölye / süreç fotoğrafı
+        name: studio_image
+        widget: image
+        required: false

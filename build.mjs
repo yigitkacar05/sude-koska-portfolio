@@ -1,0 +1,11 @@
+import {readFileSync,writeFileSync,cpSync,rmSync,existsSync} from 'node:fs';
+const content=JSON.parse(readFileSync('content.json','utf8'));
+if(!Array.isArray(content.works)||!content.settings)throw new Error('Invalid portfolio content');
+const repo=(process.env.REPOSITORY_URL||'').match(/github\.com[/:]([^/]+)\/([^/]+?)(?:\.git)?\/?$/i);
+const repository=process.env.CMS_REPO||(repo?`${repo[1]}/${repo[2]}`:'OWNER/sude-koska-portfolio');
+if(!/^[\w.-]+\/[\w.-]+$/.test(repository))throw new Error('Invalid GitHub repository');
+if(existsSync('dist'))rmSync('dist',{recursive:true,force:true});
+cpSync('site','dist',{recursive:true});
+writeFileSync('dist/content.js','window.SUDE_CONTENT = '+JSON.stringify(content)+';\n');
+writeFileSync('dist/admin/config.yml',readFileSync('cms-template.yml','utf8').replace('REPOSITORY_PLACEHOLDER',repository));
+console.log('Portfolio built. CMS repository:',repository);
